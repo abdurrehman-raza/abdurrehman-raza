@@ -24,11 +24,3 @@
 - Ubuntu Linux (host os)
 
 ---
-
-## 🎯 Why I’m on GitHub
-I use GitHub to:
-- Practice programming consistently
-- Track my learning progress
-- Build a strong technical foundation for future studies
-
----
